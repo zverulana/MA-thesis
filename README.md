@@ -4,7 +4,7 @@
 
 ## Текущий этап
 
-Этап 2: дизайн MRT (Tasks 1-3), baselines (StaticOLS, Tree, WCLS, ARX, Seq) и сравнение на HeartSteps по прогнозу Y и WCLS ATE.
+Этап 3: модель PDHM (латентная нагрузка $z$, индивидуальный прогноз $\tau$), динамический baseline ExpHabBaseline и первый прогон на HeartSteps (Task 1 по $Y$ + модельный $\hat\tau$).
 
 Основной файл: `research_habituation_mrt.ipynb`.
 
@@ -16,4 +16,8 @@
 
 ## Окружение
 
-Работаю в Python 3.10+ / Jupyter. Стек этапа 2: `pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy`, `scikit-learn`, `statsmodels`; опционально `catboost` / `torch`.
+Работаю в Python 3.10+ / Jupyter. Стек этапа 3: `pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy`, `scikit-learn`, `statsmodels`; опционально `catboost` / `torch`.
+
+## Что дальше
+
+Этап 4: синтетический генератор MRT и проверка восстановления истинного $\tau$.
