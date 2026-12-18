@@ -32,7 +32,7 @@ def _toy_model(beta=1.0, gamma=0.5, kappa=math.log(2), eta=1.0):
 def test_tau_path_A_101():
     # dt=1, kappa=ln2 -> half-life 1: z: 0 ->(+1)->1; decay 0.5; +0 ->0.5; decay 0.25; tau before add
     # Actually: step0 z=0 tau=1; z=1
-    # step1 decay z=0.5, tau=1-0.5*0.5=0.75 — not matching audit 0.50
+    # step1 decay z=0.5, tau=1-0.5*0.5=0.75 - not matching audit 0.50
     # audit: tau = 1.00, 0.50, 0.75 with A=(1,0,1)
     # If kappa=0 (no decay between 0 and 1): z0=0 tau=1; z=1; z1=1 tau=0.5; z=1; decay?
     # For third tau=0.75 need z=0.5 before A, so decay from 1 to 0.5 between step1 and 2: kappa*dt=ln2
@@ -88,7 +88,7 @@ def test_forecast_matches_predict_continuation():
 
 def test_eta_gamma_scale_invariance_broken_by_fixed_eta():
     # при eta=1 произведение кодируется в gamma; симуляция с разными (eta,gamma) при том же произведении
-    # даёт одинаковый tau path в генераторе - fit восстанавливает amplitude≈product
+    # дает одинаковый tau path в генераторе - fit восстанавливает amplitude≈product
     pass
 
 
